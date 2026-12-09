@@ -6,6 +6,12 @@ Komik full 41 halaman, sudah diwarnai. Cover halaman 1 adalah warna resmi, halam
 
 Copyright Boruto: Two Blue Vortex © Masashi Kishimoto / Mikio Ikemoto / Shueisha. Pewarnaan ini dibuat untuk keperluan pribadi/fan.
 
+## 🎬 Video Full (Motion Comic)
+
+Klik untuk memutar versi video — 41 halaman berwarna, durasi 3:28:
+
+[▶ boruto-tbv34-full-color.mp4](boruto-tbv34-full-color.mp4)
+
 ## Halaman 1
 
 ![Halaman 1](comic/h01.jpg)
