@@ -1,6 +1,6 @@
 # Boruto: Two Blue Vortex — Bab 01 (Versi Berwarna AI)
 
-Komik 50 halaman ini diwarnai memakai AI di Google Colab. Garis tinta, panel, dan teks balon asli tetap dipertahankan — yang ditambahkan hanya warnanya.
+Komik 50 halaman ini diwarnai otomatis memakai AI di Google Colab. Garis tinta, panel, dan teks balon asli tetap dipertahankan di resolusi penuh — yang ditambahkan hanya warnanya.
 
 | Keterangan | Detail |
 |---|---|
@@ -8,10 +8,11 @@ Komik 50 halaman ini diwarnai memakai AI di Google Colab. Garis tinta, panel, da
 | Bab | 01 |
 | Jumlah halaman | 50 halaman |
 | Sumber halaman asli | Komiku — https://komiku.org/boruto-two-blue-vortex-chapter-01/ |
-| Versi ini | Pewarnaan AI — DreamLike Anime 1.0 + ControlNet Canny (Img2Img) di Google Colab GPU T4 |
-| Ukuran gambar | 512 × 768 piksel (JPG) |
+| Versi ini | Pewarnaan otomatis — qweasdd/manga-colorization-v2 (ONNX) di Google Colab |
+| Ukuran gambar | 900 × 1290 piksel (JPG) |
+| Halaman color asli | Halaman 1 dan 50 (dari sumber, tidak diwarnai ulang) |
 
-> **Catatan:** Warna otomatis dari AI bisa berbeda dengan versi resmi (misalnya warna rambut atau pakaian karakter). Teks pada balon dan narasi adalah teks asli dari sumbernya, dipertahankan apa adanya.
+> **Catatan:** Warna adalah hasil prediksi AI, jadi bisa berbeda dari versi resmi/canon (misalnya warna kacamata Sarada atau rambut Eida). Teks pada balon dan narasi adalah teks asli dari sumber, dipertahankan apa adanya.
 >
 > Copyright Boruto: Two Blue Vortex © Masashi Kishimoto / Mikio Ikemoto / Shueisha. Pewarnaan ini dibuat untuk keperluan pribadi/fan.
 
@@ -323,10 +324,11 @@ Komik 50 halaman ini diwarnai memakai AI di Google Colab. Garis tinta, panel, da
 
 ## Tentang Versi Berwarna Ini
 
-- **Model:** DreamLike Anime 1.0 (anime fine-tune) + ControlNet Canny / Img2Img
-- **Runtime:** Google Colab GPU T4 (Tesla T4 16 GB VRAM)
-- **Teknik:** halaman hitam-putih diberi warna oleh AI, lalu digabungkan kembali dengan garis tinta aslinya agar teks balon tetap tajam dan terbaca
-- **Pengaturan:** 512 × 768 piksel, 25 langkah, panduan 7,5, strength 0,75
+- **Model:** qweasdd/manga-colorization-v2 (generator ONNX fp16; Hugging Face: Faridzar/manga-colorization-v2-onnx)
+- **Runtime:** Google Colab GPU T4
+- **Teknik:** model memprediksi warna di 512 × 768, lalu luminansi garis/teks asli ditempel kembali di resolusi penuh 900 × 1290 (ink retention) agar teks balon tetap tajam
+- **Halaman color asli:** halaman 1 dan 50 dari sumber dipertahankan apa adanya
+- **Catatan:** warna karakter adalah prediksi AI, bukan warna canon resmi
 - **Bab lain:** Bab 34 ada di comic.md
 
 ---
