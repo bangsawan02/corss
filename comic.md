@@ -21,6 +21,82 @@ Klik untuk memutar versi video — 41 halaman berwarna, durasi 3:28:
 
 [▶ boruto-tbv34-full-color.mp4](boruto-tbv34-full-color.mp4)
 
+## 🎨 Versi Workers AI (Sebagian: 18/41 Halaman)
+
+Halaman-halaman berikut digambar ulang memakai **Cloudflare Workers AI (FLUX.2 Klein 4B, mode editing)** yang dijalankan dari Google Colab. Baru selesai 18 halaman (h01, h02, h03, h04, h05, h06, h07, h08, h09, h10, h11, h12, h13, h14, h15, h16, h17, h18) dan prosesnya dijeda dulu; halaman berikutnya belum dibuat. Folder ini terpisah dari versi AI sebelumnya di folder comic-ai/.
+
+#### h01 — Workers AI
+
+![Halaman 1 versi Workers AI](comic-ai-cf/h01.jpg)
+
+#### h02 — Workers AI
+
+![Halaman 2 versi Workers AI](comic-ai-cf/h02.jpg)
+
+#### h03 — Workers AI
+
+![Halaman 3 versi Workers AI](comic-ai-cf/h03.jpg)
+
+#### h04 — Workers AI
+
+![Halaman 4 versi Workers AI](comic-ai-cf/h04.jpg)
+
+#### h05 — Workers AI
+
+![Halaman 5 versi Workers AI](comic-ai-cf/h05.jpg)
+
+#### h06 — Workers AI
+
+![Halaman 6 versi Workers AI](comic-ai-cf/h06.jpg)
+
+#### h07 — Workers AI
+
+![Halaman 7 versi Workers AI](comic-ai-cf/h07.jpg)
+
+#### h08 — Workers AI
+
+![Halaman 8 versi Workers AI](comic-ai-cf/h08.jpg)
+
+#### h09 — Workers AI
+
+![Halaman 9 versi Workers AI](comic-ai-cf/h09.jpg)
+
+#### h10 — Workers AI
+
+![Halaman 10 versi Workers AI](comic-ai-cf/h10.jpg)
+
+#### h11 — Workers AI
+
+![Halaman 11 versi Workers AI](comic-ai-cf/h11.jpg)
+
+#### h12 — Workers AI
+
+![Halaman 12 versi Workers AI](comic-ai-cf/h12.jpg)
+
+#### h13 — Workers AI
+
+![Halaman 13 versi Workers AI](comic-ai-cf/h13.jpg)
+
+#### h14 — Workers AI
+
+![Halaman 14 versi Workers AI](comic-ai-cf/h14.jpg)
+
+#### h15 — Workers AI
+
+![Halaman 15 versi Workers AI](comic-ai-cf/h15.jpg)
+
+#### h16 — Workers AI
+
+![Halaman 16 versi Workers AI](comic-ai-cf/h16.jpg)
+
+#### h17 — Workers AI
+
+![Halaman 17 versi Workers AI](comic-ai-cf/h17.jpg)
+
+#### h18 — Workers AI
+
+![Halaman 18 versi Workers AI](comic-ai-cf/h18.jpg)
+
 ## Daftar Isi
 
 [Halaman 1](#halaman-1) · [Halaman 2](#halaman-2) · [Halaman 3](#halaman-3) · [Halaman 4](#halaman-4) · [Halaman 5](#halaman-5) · [Halaman 6](#halaman-6) · [Halaman 7](#halaman-7) · [Halaman 8](#halaman-8) · [Halaman 9](#halaman-9) · [Halaman 10](#halaman-10) · [Halaman 11](#halaman-11) · [Halaman 12](#halaman-12) · [Halaman 13](#halaman-13) · [Halaman 14](#halaman-14) · [Halaman 15](#halaman-15) · [Halaman 16](#halaman-16) · [Halaman 17](#halaman-17) · [Halaman 18](#halaman-18) · [Halaman 19](#halaman-19) · [Halaman 20](#halaman-20) · [Halaman 21](#halaman-21) · [Halaman 22](#halaman-22) · [Halaman 23](#halaman-23) · [Halaman 24](#halaman-24) · [Halaman 25](#halaman-25) · [Halaman 26](#halaman-26) · [Halaman 27](#halaman-27) · [Halaman 28](#halaman-28) · [Halaman 29](#halaman-29) · [Halaman 30](#halaman-30) · [Halaman 31](#halaman-31) · [Halaman 32](#halaman-32) · [Halaman 33](#halaman-33) · [Halaman 34](#halaman-34) · [Halaman 35](#halaman-35) · [Halaman 36](#halaman-36) · [Halaman 37](#halaman-37) · [Halaman 38](#halaman-38) · [Halaman 39](#halaman-39) · [Halaman 40](#halaman-40) · [Halaman 41](#halaman-41)
@@ -282,5 +358,7 @@ Klik untuk memutar versi video — 41 halaman berwarna, durasi 3:28:
 - **Halaman asli (pewarnaan):** folder comic/ di repo ini, tidak diubah
 
 ---
+
+- **Versi Workers AI sebagian:** folder comic-ai-cf/ (h01, h02, h03, h04, h05, h06, h07, h08, h09, h10, h11, h12, h13, h14, h15, h16, h17, h18), Cloudflare Workers AI FLUX.2 Klein 4B via Colab
 
 *Dibuat otomatis dengan AI di Google Colab.*
