@@ -9,7 +9,7 @@ Chapter 03 diwarnai otomatis memakai AI di Google Colab. Garis tinta, panel, dan
 | Jumlah gambar | 13 strip (format sumber; 25 file gambar digabung menjadi 13 strip) |
 | Sumber halaman asli | Komiku — https://komiku.org/boruto-two-blue-vortex-chapter-03/ |
 | Versi ini | Pewarnaan otomatis — qweasdd/manga-colorization-v2 (ONNX) di Google Colab GPU T4 |
-| Ukuran gambar | lebar 800 px; tinggi mengikuti strip asli (umumnya 4096 px) |
+| Ukuran gambar | lebar 1600 px (HD, upscale 2x); tinggi mengikuti strip asli (umumnya 8192 px) |
 | Bagian berwarna asli | h01 (cover + halaman pembuka berwarna), h07 (header kredit), serta banner/logo berwarna — dipertahankan apa adanya |
 
 > **Catatan:** Sumber chapter ini berbentuk 13 gambar strip panjang, bukan halaman terpisah. Setiap "halaman" di bawah adalah satu strip sesuai sumber, jadi pembaca cukup scroll. Warna adalah hasil prediksi AI dan bisa berbeda dari versi resmi/canon; teks balon dan narasi tetap teks asli.
@@ -106,6 +106,7 @@ Chapter 03 diwarnai otomatis memakai AI di Google Colab. Garis tinta, panel, dan
 - **Runtime:** Google Colab GPU T4, onnxruntime-gpu
 - **Penggabungan sumber:** file `1_part1` + `1_part2` … `12_part1` + `12_part2` digabung vertikal menjadi strip h01–h12; file 13 menjadi h13
 - **Teknik:** warna diprediksi pada rasio asli (lebar 512 px, tinggi menyesuaikan), lalu luminansi garis/teks asli ditempel kembali di resolusi penuh (ink retention); bagian yang sudah berwarna di sumber dipertahankan piksel-per-piksel
+- **HD:** di-upscale 2x memakai Real-ESRGAN anime (lebar 800 → 1600 px) agar garis dan teks lebih tajam saat di-zoom
 - **Catatan:** warna karakter adalah prediksi AI, bukan warna canon resmi; kulit cenderung warm/kekuningan
 - **Bab lain:** Bab 01 dan 02 ada di boruto-ch01-color.md dan boruto-ch02-color.md
 
