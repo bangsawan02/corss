@@ -100,6 +100,7 @@ Halaman-halaman berikut digambar ulang memakai **Cloudflare Workers AI (FLUX.2 K
 ## Chapter Lain di Repo Ini
 
 - [Boruto Bab 01 — Versi Berwarna (50 halaman)](boruto-ch01-color.md)
+- [Boruto Bab 02 — Versi Berwarna (45 halaman)](boruto-ch02-color.md)
 
 ## Daftar Isi
 
