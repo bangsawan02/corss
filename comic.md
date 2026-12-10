@@ -97,6 +97,10 @@ Halaman-halaman berikut digambar ulang memakai **Cloudflare Workers AI (FLUX.2 K
 
 ![Halaman 18 versi Workers AI](comic-ai-cf/h18.jpg)
 
+## Chapter Lain di Repo Ini
+
+- [Boruto Bab 01 — Versi Berwarna (50 halaman)](boruto-ch01-color.md)
+
 ## Daftar Isi
 
 [Halaman 1](#halaman-1) · [Halaman 2](#halaman-2) · [Halaman 3](#halaman-3) · [Halaman 4](#halaman-4) · [Halaman 5](#halaman-5) · [Halaman 6](#halaman-6) · [Halaman 7](#halaman-7) · [Halaman 8](#halaman-8) · [Halaman 9](#halaman-9) · [Halaman 10](#halaman-10) · [Halaman 11](#halaman-11) · [Halaman 12](#halaman-12) · [Halaman 13](#halaman-13) · [Halaman 14](#halaman-14) · [Halaman 15](#halaman-15) · [Halaman 16](#halaman-16) · [Halaman 17](#halaman-17) · [Halaman 18](#halaman-18) · [Halaman 19](#halaman-19) · [Halaman 20](#halaman-20) · [Halaman 21](#halaman-21) · [Halaman 22](#halaman-22) · [Halaman 23](#halaman-23) · [Halaman 24](#halaman-24) · [Halaman 25](#halaman-25) · [Halaman 26](#halaman-26) · [Halaman 27](#halaman-27) · [Halaman 28](#halaman-28) · [Halaman 29](#halaman-29) · [Halaman 30](#halaman-30) · [Halaman 31](#halaman-31) · [Halaman 32](#halaman-32) · [Halaman 33](#halaman-33) · [Halaman 34](#halaman-34) · [Halaman 35](#halaman-35) · [Halaman 36](#halaman-36) · [Halaman 37](#halaman-37) · [Halaman 38](#halaman-38) · [Halaman 39](#halaman-39) · [Halaman 40](#halaman-40) · [Halaman 41](#halaman-41)
