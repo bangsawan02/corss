@@ -101,6 +101,7 @@ Halaman-halaman berikut digambar ulang memakai **Cloudflare Workers AI (FLUX.2 K
 
 - [Boruto Bab 01 — Versi Berwarna (50 halaman)](boruto-ch01-color.md)
 - [Boruto Bab 02 — Versi Berwarna (45 halaman)](boruto-ch02-color.md)
+- [Boruto Bab 03 — Versi Berwarna (13 strip)](boruto-ch03-color.md)
 
 ## Daftar Isi
 
