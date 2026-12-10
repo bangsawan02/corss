@@ -1,177 +1,286 @@
-# Boruto: Two Blue Vortex — Chapter 34 "Used to It" (Full Color)
+# Boruto: Two Blue Vortex — Bab 34 “Terbiasa” (Versi Gambar Ulang AI)
 
-Komik full 41 halaman, sudah diwarnai. Cover halaman 1 adalah warna resmi, halaman 2–41 diwarnai otomatis (model manga-colorization lokal) dengan tinta dan teks asli tetap dipertahankan.
+Komik 41 halaman ini **digambar ulang menggunakan AI** di Google Colab. Setiap halaman dibuat ulang berdasarkan adegan pada halaman aslinya, sekarang ditampilkan dalam Bahasa Indonesia yang rapi dan nyaman dibaca di GitHub.
 
-> Catatan: warna otomatis bisa tidak selalu sama dengan versi resmi (mis. warna rambut beberapa karakter). Versi teks Inggris (Komiku terblokir Cloudflare saat diambil).
+| Keterangan | Detail |
+|---|---|
+| Judul | Boruto: Two Blue Vortex |
+| Bab | 34 — “Terbiasa” (Used to It) |
+| Jumlah halaman | 41 halaman |
+| Versi ini | Gambar ulang AI — Stable Diffusion 1.5 di Google Colab (GPU T4) |
+| Ukuran gambar | 512 × 768 piksel (JPG) |
+| Halaman asli | Tersimpan di folder comic/ pada repo ini |
 
-Copyright Boruto: Two Blue Vortex © Masashi Kishimoto / Mikio Ikemoto / Shueisha. Pewarnaan ini dibuat untuk keperluan pribadi/fan.
+> **Catatan penting:** Versi ini adalah *reinterpretasi buatan AI* per halaman, bukan reproduksi resmi dan bukan hasil pewarnaan ulang. Wajah, komposisi, dan detail gambar bisa berbeda dari aslinya, dan teks balon percakapan tidak ikut digambar ulang. Untuk naskah dan gambar asli, silakan lihat folder comic/ dan video di bawah.
+>
+> Copyright Boruto: Two Blue Vortex © Masashi Kishimoto / Mikio Ikemoto / Shueisha. Versi AI ini dibuat untuk keperluan pribadi/fan dan pembelajaran.
 
-## 🎬 Video Full (Motion Comic)
+## 🎬 Video Versi Pewarnaan Asli
 
 Klik untuk memutar versi video — 41 halaman berwarna, durasi 3:28:
 
 [▶ boruto-tbv34-full-color.mp4](boruto-tbv34-full-color.mp4)
 
+## Daftar Isi
+
+[Halaman 1](#halaman-1) · [Halaman 2](#halaman-2) · [Halaman 3](#halaman-3) · [Halaman 4](#halaman-4) · [Halaman 5](#halaman-5) · [Halaman 6](#halaman-6) · [Halaman 7](#halaman-7) · [Halaman 8](#halaman-8) · [Halaman 9](#halaman-9) · [Halaman 10](#halaman-10) · [Halaman 11](#halaman-11) · [Halaman 12](#halaman-12) · [Halaman 13](#halaman-13) · [Halaman 14](#halaman-14) · [Halaman 15](#halaman-15) · [Halaman 16](#halaman-16) · [Halaman 17](#halaman-17) · [Halaman 18](#halaman-18) · [Halaman 19](#halaman-19) · [Halaman 20](#halaman-20) · [Halaman 21](#halaman-21) · [Halaman 22](#halaman-22) · [Halaman 23](#halaman-23) · [Halaman 24](#halaman-24) · [Halaman 25](#halaman-25) · [Halaman 26](#halaman-26) · [Halaman 27](#halaman-27) · [Halaman 28](#halaman-28) · [Halaman 29](#halaman-29) · [Halaman 30](#halaman-30) · [Halaman 31](#halaman-31) · [Halaman 32](#halaman-32) · [Halaman 33](#halaman-33) · [Halaman 34](#halaman-34) · [Halaman 35](#halaman-35) · [Halaman 36](#halaman-36) · [Halaman 37](#halaman-37) · [Halaman 38](#halaman-38) · [Halaman 39](#halaman-39) · [Halaman 40](#halaman-40) · [Halaman 41](#halaman-41)
+
+## Halaman-Halaman (Versi AI)
+
 ## Halaman 1
 
-![Halaman 1](comic/h01.jpg)
+![Halaman 1 versi AI](comic-ai/h01.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 2
 
-![Halaman 2](comic/h02.jpg)
+![Halaman 2 versi AI](comic-ai/h02.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 3
 
-![Halaman 3](comic/h03.jpg)
+![Halaman 3 versi AI](comic-ai/h03.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 4
 
-![Halaman 4](comic/h04.jpg)
+![Halaman 4 versi AI](comic-ai/h04.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 5
 
-![Halaman 5](comic/h05.jpg)
+![Halaman 5 versi AI](comic-ai/h05.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 6
 
-![Halaman 6](comic/h06.jpg)
+![Halaman 6 versi AI](comic-ai/h06.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 7
 
-![Halaman 7](comic/h07.jpg)
+![Halaman 7 versi AI](comic-ai/h07.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 8
 
-![Halaman 8](comic/h08.jpg)
+![Halaman 8 versi AI](comic-ai/h08.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 9
 
-![Halaman 9](comic/h09.jpg)
+![Halaman 9 versi AI](comic-ai/h09.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 10
 
-![Halaman 10](comic/h10.jpg)
+![Halaman 10 versi AI](comic-ai/h10.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 11
 
-![Halaman 11](comic/h11.jpg)
+![Halaman 11 versi AI](comic-ai/h11.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 12
 
-![Halaman 12](comic/h12.jpg)
+![Halaman 12 versi AI](comic-ai/h12.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 13
 
-![Halaman 13](comic/h13.jpg)
+![Halaman 13 versi AI](comic-ai/h13.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 14
 
-![Halaman 14](comic/h14.jpg)
+![Halaman 14 versi AI](comic-ai/h14.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 15
 
-![Halaman 15](comic/h15.jpg)
+![Halaman 15 versi AI](comic-ai/h15.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 16
 
-![Halaman 16](comic/h16.jpg)
+![Halaman 16 versi AI](comic-ai/h16.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 17
 
-![Halaman 17](comic/h17.jpg)
+![Halaman 17 versi AI](comic-ai/h17.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 18
 
-![Halaman 18](comic/h18.jpg)
+![Halaman 18 versi AI](comic-ai/h18.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 19
 
-![Halaman 19](comic/h19.jpg)
+![Halaman 19 versi AI](comic-ai/h19.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 20
 
-![Halaman 20](comic/h20.jpg)
+![Halaman 20 versi AI](comic-ai/h20.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 21
 
-![Halaman 21](comic/h21.jpg)
+![Halaman 21 versi AI](comic-ai/h21.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 22
 
-![Halaman 22](comic/h22.jpg)
+![Halaman 22 versi AI](comic-ai/h22.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 23
 
-![Halaman 23](comic/h23.jpg)
+![Halaman 23 versi AI](comic-ai/h23.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 24
 
-![Halaman 24](comic/h24.jpg)
+![Halaman 24 versi AI](comic-ai/h24.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 25
 
-![Halaman 25](comic/h25.jpg)
+![Halaman 25 versi AI](comic-ai/h25.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 26
 
-![Halaman 26](comic/h26.jpg)
+![Halaman 26 versi AI](comic-ai/h26.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 27
 
-![Halaman 27](comic/h27.jpg)
+![Halaman 27 versi AI](comic-ai/h27.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 28
 
-![Halaman 28](comic/h28.jpg)
+![Halaman 28 versi AI](comic-ai/h28.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 29
 
-![Halaman 29](comic/h29.jpg)
+![Halaman 29 versi AI](comic-ai/h29.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 30
 
-![Halaman 30](comic/h30.jpg)
+![Halaman 30 versi AI](comic-ai/h30.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 31
 
-![Halaman 31](comic/h31.jpg)
+![Halaman 31 versi AI](comic-ai/h31.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 32
 
-![Halaman 32](comic/h32.jpg)
+![Halaman 32 versi AI](comic-ai/h32.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 33
 
-![Halaman 33](comic/h33.jpg)
+![Halaman 33 versi AI](comic-ai/h33.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 34
 
-![Halaman 34](comic/h34.jpg)
+![Halaman 34 versi AI](comic-ai/h34.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 35
 
-![Halaman 35](comic/h35.jpg)
+![Halaman 35 versi AI](comic-ai/h35.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 36
 
-![Halaman 36](comic/h36.jpg)
+![Halaman 36 versi AI](comic-ai/h36.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 37
 
-![Halaman 37](comic/h37.jpg)
+![Halaman 37 versi AI](comic-ai/h37.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 38
 
-![Halaman 38](comic/h38.jpg)
+![Halaman 38 versi AI](comic-ai/h38.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 39
 
-![Halaman 39](comic/h39.jpg)
+![Halaman 39 versi AI](comic-ai/h39.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 40
 
-![Halaman 40](comic/h40.jpg)
+![Halaman 40 versi AI](comic-ai/h40.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
 
 ## Halaman 41
 
-![Halaman 41](comic/h41.jpg)
+![Halaman 41 versi AI](comic-ai/h41.jpg)
+
+[Kembali ke Daftar Isi](#daftar-isi)
+
+## Tentang Versi AI Ini
+
+- **Model:** runwayml/stable-diffusion-v1-5 (Stable Diffusion 1.5, fp16)
+- **Runtime:** Google Colab GPU T4 (Tesla T4 16 GB VRAM)
+- **Pengaturan:** 512 × 768 piksel, 20 langkah, panduan 7,5, seed berbeda per halaman
+- **Prompt per halaman:** tersimpan di comic-ai/prompts.json
+- **Halaman asli (pewarnaan):** folder comic/ di repo ini, tidak diubah
+
+---
+
+*Dibuat otomatis dengan AI di Google Colab.*
