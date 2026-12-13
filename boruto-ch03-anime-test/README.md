@@ -23,3 +23,22 @@ Sampel: satu panel Bab 03 (close-up wajah) digerakkan dengan AI image-to-video.
 
 ## Kesimpulan
 Untuk video satu chapter, motion comic (panel di-crop + zoom/pan FFmpeg) jauh lebih cepat dan teks tetap 100% utuh. Animasi AI hanya masuk akal untuk sedikit panel pilihan, itupun dengan settings gerak rendah.
+
+---
+
+## Scene animasi (motion comic) - `ch03_scene3.mp4`
+
+Video adegan 12,2 detik dari halaman HD Bab 3, 1280x720 @ 24 fps, 292 frame, 6,2 MB (H.264 crf 21).
+
+| Shot | Durasi | Isi |
+|---|---|---|
+| 1 | 3,2 s | Kawaki berdiri, wide shot + slow push-in |
+| 2 | 1,8 s | Panel "INI ADALAH PERINGATAN TERAKHIR" (teks utuh) |
+| 3 | 2,7 s | Klip aksi AI (SVD-XT) + white flash |
+| 4 | 3,2 s | Close-up Boruto + bubble "COBA SAJA... / JANGAN MEMBUATKU TERTAWA BORUTO..." |
+| 5 | 1,4 s | End card + fade out |
+
+Catatan: teks bubble tidak dianimasikan AI (hanya crop/zoom kamera) supaya tetap tajam dan terbaca.
+Klip aksi memakai SVD-XT fp16 (25 frame, motion bucket 110), crop karakter tanpa teks.
+
+Kontak sheet: `ch03_scene3_sheet.jpg`
