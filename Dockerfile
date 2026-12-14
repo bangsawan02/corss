@@ -1,14 +1,7 @@
-FROM node:22-bookworm-slim
+FROM ghcr.io/anomalyco/opencode:2.4.4
 
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends ca-certificates git curl \
-    && rm -rf /var/lib/apt/lists/*
+RUN apk add --no-cache git ca-certificates
 
-RUN npm install -g @opencode/cli \
-    && opencode --version
-
-RUN useradd -m -s /bin/bash opencode
-USER opencode
 WORKDIR /workspace
 
 ENTRYPOINT ["opencode"]
